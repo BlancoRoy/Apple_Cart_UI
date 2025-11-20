@@ -1,0 +1,23 @@
+{
+  "name": "apple_cart",
+  "version": "1.0.0",
+  "description": "apple cart project UI",
+  "license": "ISC",
+  "author": "roy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "-": "^0.0.1",
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "D": "^1.0.0"
+  },
+  "devDependencies": {
+    "sass": "^1.94.2",
+    "vite": "^7.2.2"
+  }
+}
